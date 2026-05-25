@@ -1,0 +1,6 @@
+- [ ] Create HTML structure
+- [ ] Add responsive styling
+- [ ] Implement BMI calculation logic
+- [ ] Add category classification
+- [ ] Add input validation
+- [ ] Test mobile responsiveness
